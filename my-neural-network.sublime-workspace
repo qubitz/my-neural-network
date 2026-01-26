@@ -1,0 +1,479 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"key",
+				"keycloak"
+			],
+			[
+				"Arg",
+				"Arguments"
+			],
+			[
+				"L",
+				"Log"
+			],
+			[
+				"pack",
+				"packagingCliPath"
+			],
+			[
+				"choc",
+				"chocolatey"
+			],
+			[
+				"lo",
+				"local.suffix"
+			],
+			[
+				"rand",
+				"random_pet"
+			],
+			[
+				"random",
+				"random_id"
+			],
+			[
+				"loc",
+				"local.environment_short"
+			],
+			[
+				"loca",
+				"local.environment_formal"
+			]
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"instal",
+				"Package Control: Install Package"
+			],
+			[
+				"blame",
+				"git: blame current file"
+			],
+			[
+				"stat",
+				"git: status"
+			],
+			[
+				"status",
+				"git: status"
+			],
+			[
+				"statu",
+				"git: status"
+			],
+			[
+				"close",
+				"File: Close All"
+			],
+			[
+				"diff",
+				"git: diff"
+			],
+			[
+				"new file",
+				"File: New File"
+			],
+			[
+				"install",
+				"Package Control: Install Package"
+			],
+			[
+				"packges",
+				"Package Control: List Packages"
+			],
+			[
+				"packge con",
+				"Package Control: Remove Package"
+			],
+			[
+				"chat",
+				"Copilot: Chat"
+			],
+			[
+				"co",
+				"Copilot: Chat"
+			],
+			[
+				"list pack",
+				"Package Control: List Packages"
+			],
+			[
+				"copilot",
+				"Preferences: LSP-copilot Settings"
+			],
+			[
+				"history",
+				"git: Repo History"
+			],
+			[
+				"git: lo",
+				"git: log"
+			],
+			[
+				"package",
+				"Package Control: List Packages"
+			],
+			[
+				"set syntax: c#",
+				"Set Syntax: C#"
+			],
+			[
+				"log",
+				"Set Syntax: Git Log"
+			],
+			[
+				"Install",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/C/Users/goffint/source/hack/nn"
+	],
+	"file_history":
+	[
+		"/C/Users/goffint/AppData/Roaming/Sublime Text/Packages/User/Preferences.sublime-settings",
+		"/C/Users/goffint/AppData/Roaming/Sublime Text/Packages/Default/Preferences.sublime-settings",
+		"/C/Users/goffint/source/fuel/mono-auth/src/Fuel.Api.WebService/scripts/get-token.ps1",
+		"/C/Users/goffint/source/fuel/mono-auth/src/Fuel.Api.WebService/appsettings.Production.json",
+		"/C/Users/goffint/source/fuel/mono-auth/src/packages/Fuel.Auth/AuthService.cs",
+		"/C/Users/goffint/source/fuel/mono-auth/src/Fuel.Api.WebService/docker-compose.yml",
+		"/C/Users/goffint/source/fuel/unity/Editor/MenuOptions/SyncTranslations.cs",
+		"/C/Users/goffint/source/fuel/unity/Editor/Screenshot/ScreenshotController.cs",
+		"/C/Users/goffint/source/fuel/unity/Editor/Translators/Windows/DisplayUntranslatableContentWindow.cs",
+		"/C/Users/goffint/source/fuel/unity/.github/workflows/publish_internal_npm.yml",
+		"/C/Users/goffint/source/fuel/unity/package.json",
+		"/C/Users/goffint/source/fuel/unity/Editor/Utilities/FuelEditorUtilities.cs",
+		"/C/Users/goffint/source/fuel/unity/Runtime/Translators/Serializable/ContentTranslator.cs",
+		"/C/Users/goffint/source/fuel/unity/Runtime/Translators/ContentTranslator.cs",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Api.WebService/Dockerfile",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Api.WebService/Program.cs",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Api.WebService/scripts/create-realm.ps1",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Api.WebService/scripts/get-token.ps1",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Api.WebService/docker-compose.yml",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Api.WebService/scripts/init-local.ps1",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Api.WebService/scripts/create-realm",
+		"/C/Users/goffint/source/fuel/unity/Editor/mcs.rsp",
+		"/C/Users/goffint/source/fuel/unity/Editor/MenuOptions/FuelDebug.cs",
+		"/C/Users/goffint/source/fuel/mono/test/Fuel.TextMeshPro.UnitTests/Tags/ActiveTagCollection.Tests.cs",
+		"/C/Users/goffint/source/fuel/unity/Editor/MenuOptions/LocalScreenshotOptionsWindow.cs",
+		"/C/Users/goffint/source/fuel/unity/Editor/MenuOptions/LocalScreenshot.cs",
+		"/C/Users/goffint/AppData/Roaming/Fuel/screenshot_processing.log",
+		"/C/Users/goffint/source/fuel/unity/Runtime/Utilities/FuelConfig.cs",
+		"/C/Users/goffint/source/fuel/mono/src/_build/Build.cs",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Api.WebService/Controllers/TranslationsController.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.WPF/ViewModel/ExportViewModel.cs",
+		"/C/Users/goffint/source/fuel/mono/src/packages/Fuel.Data/DialectCultureInfo.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.Common/Services/FuelClientProvider.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.Common/ResilienceHandler.cs",
+		"/C/Users/goffint/source/fuel/unity/Editor/igt.fuel.editor.asmdef",
+		"/C/Users/goffint/source/fuel/unity/Editor/Translators/Serializable/ContentTranslatorEditor.cs",
+		"/C/Users/goffint/source/fuel/unity/Runtime/Translators/Serializable/AudioTranslator.cs",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Packaging.Cli/Program.cs",
+		"/C/Users/goffint/source/fuel/archives/package-sync-unity/Editor/PackageSyncUtilities.cs",
+		"/C/Users/goffint/source/fuel/mono/src/packages/Fuel.Client/Fuel.Client.csproj",
+		"/C/Users/goffint/source/fuel/mono/.github/workflows/build-test.yml",
+		"/C/Users/goffint/source/fuel/mono/.github/workflows/publish-packages.yml",
+		"/C/Users/goffint/source/fuel/mono/.github/setup-cache/action.yml",
+		"/C/Users/goffint/source/fuel/mono/test/Directory.Build.props",
+		"/C/Users/goffint/source/fuel/Dockerfile.testwogears",
+		"/C/Users/goffint/source/fuel/unity/Runtime/Translators/Serializable/TransformTranslator.cs",
+		"/C/Users/goffint/source/fuel/desktop/.jj/repo/store/git_target",
+		"/C/Users/goffint/source/fuel/mono/nuke-output/nuget/survivor",
+		"/C/Users/goffint/source/fuel/mono/nuke-output/upm/survivor",
+		"/C/Users/goffint/source/fuel/mono/src/packages/README.md",
+		"/C/Users/goffint/source/fuel/mono/.gitignore",
+		"/C/Users/goffint/source/fuel/mono/Fuel.sln",
+		"/C/Users/goffint/source/fuel/unity/Editor/Translators/ContentTranslatorEditor.cs",
+		"/C/Users/goffint/source/fuel/mono/src/api/Fuel.Api.WebService/Dockerfile",
+		"/C/Users/goffint/source/fuel/mono/src/api/Fuel.Api.Core/Fuel.Api.Core.csproj",
+		"/C/Users/goffint/source/fuel/mono/src/api/Fuel.Api.WebService/Fuel.Api.WebService.csproj",
+		"/C/Users/goffint/source/fuel/mono/.nuke/build.schema.json",
+		"/C/Users/goffint/source/fuel/mono/src/api/Directory.Build.props",
+		"/C/Users/goffint/source/fuel/mono/Fuel.Api.slnx",
+		"/C/Users/goffint/source/fuel/translation-adapter/installer/Fuel.TranslationAdapter.WPF.Installer.wixproj",
+		"/C/Users/goffint/source/fuel/translation-adapter/installer/Product.wxs",
+		"/C/Users/goffint/source/fuel/mono/test/Fuel.Data.UnitTests/Fuel.Data.UnitTests.csproj",
+		"/C/Users/goffint/source/fuel/mono/test/Fuel.Packaging.UnitTests/Fuel.Packaging.UnitTests.csproj",
+		"/C/Users/goffint/source/fuel/mono/test/Fuel.TextMeshPro.UnitTests/Fuel.TextMeshPro.IntegrationTests.csproj",
+		"/C/Users/goffint/source/fuel/mono/test/Ignite.Common.UnitTests/Ignite.Common.UnitTests.csproj",
+		"/C/Users/goffint/.gitignore",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Api.WebService/Fuel.Api.WebService.csproj",
+		"/C/Users/goffint/source/fuel/mono/src/packages/Directory.Build.props",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Api.Core/Fuel.Api.Core.csproj",
+		"/C/Users/goffint/source/fuel/mono/src/Directory.Build.props",
+		"/C/Users/goffint/source/fuel/translation-adapter/.github/workflows/publish-release.yml",
+		"/C/Users/goffint/source/fuel/mono/Directory.Build.props",
+		"/C/Users/goffint/Documents/GOALS!!!/IDP_Competencies_2025.md",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.Common/Export.Excel/ClosedXmlExcelWriter.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.Common/FuelClientProvider.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.WPF/View/Export.xaml.cs",
+		"/C/Users/goffint/source/New folder/install_choco.ps1",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.WPF/View/ConversionViewModel.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.WPF/View/IExportViewModel.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.WPF/View/ExportViewModel.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter/Fuel.TranslationAdapter.WPF.csproj",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter/View/Export.xaml.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/scripts/Create-ChocolateyPackage.ps1",
+		"/C/Users/goffint/source/play/build-gga/xsl_transform/msbuildlauncher/Dockerfile",
+		"/C/Users/goffint/source/fuel/translation-adapter/README.md",
+		"/C/Users/goffint/source/install_choco.ps1",
+		"/C/Users/goffint/source/play/build-gga/xsl_transform/xsl-transformations/Dockerfile",
+		"/C/Users/goffint/source/fuel/mono/README.md",
+		"/C/Users/goffint/source/fuel/unity/README.md",
+		"/C/Users/goffint/source/devops/opus/README.md",
+		"/C/Users/goffint/source/fuel/mono/src/README.md",
+		"/C/Users/goffint/source/fuel/mono/src/CONTRIBUTING.md",
+		"/C/Users/goffint/source/games/tigeranddragon/TigerAndDragon/Packages/manifest.json",
+		"/C/Users/goffint/source/fuel/mono/.npmrc",
+		"/C/Users/goffint/.nuget/packages/ignite.ffmpeg/2018.10.17/ignite.ffmpeg.nuspec",
+		"/C/Users/goffint/source/fuel/translation-adapter/RELEASE.md",
+		"/C/Users/goffint/source/fuel/translation-adapter/Directory.Build.props",
+		"/C/Users/goffint/source/fuel/translation-adapter/.github/workflows/pr-validation.yml",
+		"/C/Users/goffint/source/fuel/translation-adapter/scripts/Build-Release.ps1",
+		"/C/Users/goffint/source/fuel/translation-adapter/scripts/Publish-ChocolateyPackage.ps1",
+		"/C/Users/goffint/source/fuel/translation-adapter/.github/workflows/README.md",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.Common/Fuel.TranslationAdapter.Common.csproj",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter/bin/Debug/net9.0-windows/Resources/ffmpeg.exe",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter/bin/Debug/net9.0-windows/Resources/ffprobe.exe",
+		"/C/Users/goffint/source/fuel/mono/src/Fuel.Client/FuelClient.cs",
+		"/C/Users/goffint/source/fuel/game-resources/package.json",
+		"/C/Users/goffint/source/fuel/game-resources/Runtime/Controller/LocalizationController.cs",
+		"/C/p4/goffint_tools/Tools_K/Aurora/LightingTools/Aurora.Interface/Aurora.Interface.csproj",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.Common/Export.Excel/ExcelExport.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter.Common/Export/WebServiceDataSource.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/src/Fuel.TranslationAdapter/ViewModel/ExportViewModel.cs",
+		"/C/Users/goffint/source/fuel/translation-adapter/test/Fuel.TranslationAdapter.Common.UnitTests/Export/GivenAWebServiceDataSource.cs",
+		"/C/Users/goffint/source/fuel/api/src/Fuel.Api.Mongo/Database/GameTable/MongoGameTable.cs",
+		"/C/Users/goffint/source/fuel/mono/test/Fuel.Api.LoadTests/bin/Debug/net9.0/reports/2025-09-22_21.30.44_session_1fc63846/nbomber_report_2025-09-22--21-31-29.md",
+		"/C/p4/goffint_tools/AscentSDK/AscentSDKRelease6.8.0Core/Cabinet.Presentation/PeripheralLights/bin/Debug/IGT.Game.Core.Presentation.PeripheralLights.xml",
+		"/C/p4/goffint_tools/AscentSDK/AscentSDKRelease6.8.0Core/Cabinet.Presentation/PeripheralLights/Devices/StreamingLightHardwareMismatchException.cs",
+		"/C/Users/goffint/source/fuel/api/test/EndToEnd.IntegrationTests/EndToEnd.METHOD.received.bin",
+		"/C/p4/goffint_tools/AscentSDK/AscentSDKRelease6.8.0Core/Cabinet.Presentation/PeripheralLights/Devices/HardwareSpecs.cs",
+		"/C/Users/goffint/AppData/Roaming/JetBrains/Rider2025.1/scratches/scratch_2.txt",
+		"/C/Users/goffint/source/fuel/api/infra/outputs.tf",
+		"/C/Users/goffint/source/fuel/api/docker-compose.yml",
+		"/C/Users/goffint/source/fuel/api/Dockerfile",
+		"/C/Users/goffint/source/fuel/api/infra/README.md",
+		"/C/Users/goffint/source/fuel/api/infra/terraform.tfvars",
+		"/C/Users/goffint/source/fuel/api/infra/terraform.tfstate",
+		"/C/Users/goffint/source/fuel/api/infra/main.tf",
+		"/C/Users/goffint/.npmrc",
+		"/C/Users/goffint/source/mpt/remakr/src/Remakr.Ui.Cli/ResultChecker.cs"
+	],
+	"find":
+	{
+		"height": 37.0
+	},
+	"find_in_files":
+	{
+		"height": 130.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": true,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 37.0
+	},
+	"input":
+	{
+		"height": 47.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.GitSavvy":
+	{
+		"height": 148.0,
+		"history":
+		[
+		]
+	},
+	"output.GitSavvy_Help":
+	{
+		"height": 148.0,
+		"history":
+		[
+		]
+	},
+	"output.LSP Log Panel":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.diagnostics":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.mdpopups":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.mdpopups-dummy":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.show_commit_info":
+	{
+		"height": 130.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "my-neural-network.sublime-project",
+	"replace":
+	{
+		"height": 70.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"Content",
+				"unity\\Runtime\\Translators\\Serializable\\ContentTranslator.cs"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 363.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 760.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+		"lsp_show_inlay_hints": false
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": false,
+	"side_bar_width": 435.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

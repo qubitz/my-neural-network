@@ -8,30 +8,39 @@ const eps_value = std.math.floatEps(f32);
 
 pub fn main() !void {
     // training data
-    const in: f32 = 1;
-    const want: f32 = 1;
+    const ins = [_]f32{ 1, 0, 0.2 };
+    const want: f32 = 0.5;
 
     // initial network
     var weight: f32 = 0.5;
     var bias: f32 = 0.1;
+    std.debug.print("STARTING weight={}\tbias={}\n\n", .{ weight, bias });
 
-    // run
-    std.debug.print("w={}\tb={}\n", .{ weight, bias });
-    var z = weightedSum(in, weight, bias);
-    var a = normalize(z);
-    std.debug.print("want={},got={}\n", .{ want, a });
+    for (1..11) |i| {
+        std.debug.print("GENERATION={}\n", .{i});
+        for (ins) |in| {
+            // run
+            const z = weightedSum(in, weight, bias);
+            const a = normalize(z);
+            std.debug.print("gave={}\twant={}\tgot={}\n", .{ in, want, a });
 
-    for (0..10) |_| {
-        // train
-        const d = dNormalize(z) * 2 * (a - want);
-        bias += d;
-        weight += in * d;
+            // train
+            const d = dNormalize(z) * 2 * (a - want);
+            bias += d;
+            weight += in * d;
+            std.debug.print("weight={}\tbias={}\n", .{ weight, bias });
+        }
+        std.debug.print("\n", .{});
+    }
 
+    std.debug.print("DONE TRAINING\n", .{});
+
+    for (ins) |in| {
         // run
-        std.debug.print("w={}\tb={}\n", .{ weight, bias });
-        z = weightedSum(in, weight, bias);
-        a = normalize(z);
-        std.debug.print("want={},got={}\n", .{ want, a });
+        std.debug.print("weight={}\tbias={}\n", .{ weight, bias });
+        const z = weightedSum(in, weight, bias);
+        const a = normalize(z);
+        std.debug.print("gave={}\twant={}\tgot={}\n", .{ in, want, a });
     }
 }
 

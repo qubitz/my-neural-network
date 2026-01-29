@@ -7,7 +7,7 @@ const expectApproxEqAbs = std.testing.expectApproxEqAbs;
 const eps_value = std.math.floatEps(f32);
 
 pub fn main() !void {
-    const gpa = std.heap.DebugAllocator(.{}).init;
+    // const gpa = std.heap.DebugAllocator(.{}).init;
 
     // training data
     const ins = [_]f32{ 1, 0, 0.2 };
@@ -16,61 +16,75 @@ pub fn main() !void {
     const Neuron = struct {
         weight: f32,
         bias: f32,
+        pre: f32 = 0,
+        act: f32 = 0,
+        c: f32 = 0,
         fn print(self: *const @This(), buf: []u8) ![]u8 {
             return try std.fmt.bufPrint(buf, "{} | {}", .{ self.weight, self.bias });
         }
     };
 
     // initial network
-    const network = [_]Neuron{
-        .{
-            .weight = 0.5,
-            .bias = 0.1,
-        },
+    var network = [_]Neuron{
+        .{ .weight = 0.5, .bias = 0.1 },
         .{ .weight = -0.4, .bias = -0.1 },
     };
     var buf: [100]u8 = undefined;
-    std.debug.print("STARTING\n{s}\n{s}\n\n", .{
+    std.debug.print("STARTING\n0: {s}\n1: {s}\n", .{
         try network[0].print(buf[0..50]),
         try network[1].print(buf[50..]),
     });
+    for (ins) |in| {
+        const layer0 = &network[0];
+        const act0 = normalize(weightedSum(in, layer0.weight, layer0.bias));
 
-    for (1..11) |i| {
-        std.debug.print("GENERATION={}\n", .{i});
+        const layer1 = &network[1];
+        const act1 = normalize(weightedSum(act0, layer1.weight, layer1.bias));
+
+        std.debug.print("gave={}\twant={}\tgot={}\n", .{ in, want, act1 });
+    }
+    std.debug.print("\n", .{});
+
+    for (0..5) |i| {
+        std.debug.print("GENERATION={}\n", .{i + 1});
         for (ins) |in| {
-            const Layer = struct { pre: f32, act: f32 };
-            const stack = try std.array_list.Aligned(Layer, null).initCapacity(gpa.allocator(), 2);
-
             // run
-            var l = stack.addOneAssumeCapacity();
-            l.pre = weightedSum(in, network[0].weight, network[0].bias);
-            l.act = normalize(l.pre);
+            var layer0 = &network[0];
+            layer0.pre = weightedSum(in, layer0.weight, layer0.bias);
+            layer0.act = normalize(layer0.pre);
 
-            // run
-            l = stack.addOneAssumeCapacity();
-            l.pre = weightedSum(in, network[0].weight, network[0].bias);
-            l.act = normalize(l.pre);
-            std.debug.print("gave={}\twant={}\tgot={}\n", .{ in, want, l.act });
+            var layer1 = &network[1];
+            layer1.pre = weightedSum(layer0.act, layer1.weight, layer1.bias);
+            layer1.act = normalize(layer1.pre);
+            std.debug.print("gave={}\twant={}\tgot={}\n", .{ in, want, layer1.act });
 
             // train
-            l = try stack.pop();
-            const d = dNormalize(l.pre) * 2 * (l.act - want);
-            bias += d;
-            weight += in * d;
-            std.debug.print("weight={}\tbias={}\n", .{ weight, bias });
+            var d = dNormalize(layer1.pre) * 2 * (layer1.act - want);
+            layer1.bias += d;
+            layer1.weight += layer0.act * d;
+            layer1.c = layer1.weight * d;
+
+            d = dNormalize(layer0.pre) * layer1.c;
+            layer0.bias += d;
+            layer0.weight += in * d;
+
+            std.debug.print("0: {s}\n", .{try layer0.print(&buf)});
+            std.debug.print("1: {s}\n", .{try layer1.print(&buf)});
         }
         std.debug.print("\n", .{});
     }
 
-    // std.debug.print("DONE TRAINING\n", .{});
+    std.debug.print("DONE TRAINING\n", .{});
 
-    // for (ins) |in| {
-    //     // run
-    //     std.debug.print("weight={}\tbias={}\n", .{ weight, bias });
-    //     const z = weightedSum(in, weight, bias);
-    //     const a = normalize(z);
-    //     std.debug.print("gave={}\twant={}\tgot={}\n", .{ in, want, a });
-    // }
+    for (ins) |in| {
+        const layer0 = &network[0];
+        const act0 = normalize(weightedSum(in, layer0.weight, layer0.bias));
+
+        const layer1 = &network[1];
+        const act1 = normalize(weightedSum(act0, layer1.weight, layer1.bias));
+
+        std.debug.print("gave={}\twant={}\tgot={}\n", .{ in, want, act1 });
+    }
 }
 
 inline fn normalize(pre: f32) f32 {

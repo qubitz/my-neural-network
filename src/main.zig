@@ -15,36 +15,27 @@ pub fn main() !void {
     var weight: f32 = 0.5;
     var bias: f32 = 0.1;
 
-    // 1st run
+    // run
     std.debug.print("w={}\tb={}\n", .{ weight, bias });
     var z = weightedSum(in, weight, bias);
     var a = normalize(z);
     std.debug.print("want={},got={}\n", .{ want, a });
 
-    // 1st train
-    var d = dNormalize(z) * 2 * (a - want);
-    bias += d;
-    weight += in * d;
+    for (0..10) |_| {
+        // train
+        const d = dNormalize(z) * 2 * (a - want);
+        bias += d;
+        weight += in * d;
 
-    // 2nd run
-    std.debug.print("w={}\tb={}\n", .{ weight, bias });
-    z = weightedSum(in, weight, bias);
-    a = normalize(z);
-    std.debug.print("want={},got={}\n", .{ want, a });
-
-    // 2nd train
-    d = dNormalize(z) * 2 * (a - want);
-    bias += d;
-    weight += in * d;
-
-    // 3rd run
-    std.debug.print("w={}\tb={}\n", .{ weight, bias });
-    z = weightedSum(in, weight, bias);
-    a = normalize(z);
-    std.debug.print("want={},got={}\n", .{ want, a });
+        // run
+        std.debug.print("w={}\tb={}\n", .{ weight, bias });
+        z = weightedSum(in, weight, bias);
+        a = normalize(z);
+        std.debug.print("want={},got={}\n", .{ want, a });
+    }
 }
 
-fn normalize(pre: f32) f32 {
+inline fn normalize(pre: f32) f32 {
     if (pre >= 0) {
         return 1 / (1 + @exp(-pre));
     } else {
@@ -54,7 +45,7 @@ fn normalize(pre: f32) f32 {
     }
 }
 
-fn weightedSum(act_prev: f32, weight: f32, bias: f32) f32 {
+inline fn weightedSum(act_prev: f32, weight: f32, bias: f32) f32 {
     return act_prev * weight + bias;
 }
 
